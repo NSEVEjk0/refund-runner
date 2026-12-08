@@ -9,7 +9,6 @@ The first workflow focuses on **a refund the merchant has already promised**.
 - [Narrated demonstration](https://refund.139.84.249.47.sslip.io/demo/refund-runner-demo.mp4) · [slides](https://refund.139.84.249.47.sslip.io/demo/refund-runner-slides.pdf)
 - [Source and setup ZIP](https://refund.139.84.249.47.sslip.io/source/refund-runner-source.zip)
 - [Recorded fictional case](https://refund.139.84.249.47.sslip.io/demo/evidence.json) · [containment receipts](https://refund.139.84.249.47.sslip.io/demo/containment.json)
-- [Official Vultr Agent Rush challenge](https://lablab.ai/ai-hackathons/vultr-hackathon)
 
 ![The fictional Refund Runner case](docs/cover.png)
 
